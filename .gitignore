@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Benchmark run logs (transient stdout; the JSON/CSV results are the artifacts)
+results/*.log
+
+# OS / editor cruft
+.DS_Store
+*.swp
