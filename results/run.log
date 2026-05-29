@@ -1,0 +1,200 @@
+# endpoints to run: 48  (project=ai-readiness-awl)
+# runner origin: Jaipur, IN (AS24560 Bharti Airtel Ltd., Telemedia Services)
+  - gemini-3.5-flash             global        thinking=minimal
+  - gemini-3.5-flash             asia-south1   thinking=minimal
+  - gemini-3.5-flash             us-central1   thinking=minimal
+  - gemini-3.5-flash             europe-west1  thinking=minimal
+  - gemini-3.5-flash             global        thinking=low
+  - gemini-3.5-flash             global        thinking=medium
+  - gemini-3.5-flash             global        thinking=high
+  - gemini-3-flash-preview       global        thinking=minimal
+  - gemini-3-flash-preview       asia-south1   thinking=minimal
+  - gemini-3-flash-preview       us-central1   thinking=minimal
+  - gemini-3-flash-preview       europe-west1  thinking=minimal
+  - gemini-3-flash-preview       global        thinking=low
+  - gemini-3-flash-preview       global        thinking=medium
+  - gemini-3-flash-preview       global        thinking=high
+  - gemini-3.1-flash-lite        global        thinking=minimal
+  - gemini-3.1-flash-lite        asia-south1   thinking=minimal
+  - gemini-3.1-flash-lite        us-central1   thinking=minimal
+  - gemini-3.1-flash-lite        europe-west1  thinking=minimal
+  - gemini-3.1-flash-lite        global        thinking=low
+  - gemini-3.1-flash-lite        global        thinking=medium
+  - gemini-3.1-flash-lite        global        thinking=high
+  - gemini-3.1-pro-preview       global        thinking=minimal
+  - gemini-3.1-pro-preview       asia-south1   thinking=minimal
+  - gemini-3.1-pro-preview       us-central1   thinking=minimal
+  - gemini-3.1-pro-preview       europe-west1  thinking=minimal
+  - gemini-3.1-pro-preview       global        thinking=low
+  - gemini-3.1-pro-preview       global        thinking=medium
+  - gemini-3.1-pro-preview       global        thinking=high
+  - gemini-2.5-flash             global        thinking=minimal
+  - gemini-2.5-flash             asia-south1   thinking=minimal
+  - gemini-2.5-flash             us-central1   thinking=minimal
+  - gemini-2.5-flash             europe-west1  thinking=minimal
+  - gemini-2.5-flash             global        thinking=low
+  - gemini-2.5-flash             global        thinking=medium
+  - gemini-2.5-flash             global        thinking=high
+  - gemini-2.5-flash-lite        global        thinking=minimal
+  - gemini-2.5-flash-lite        asia-south1   thinking=minimal
+  - gemini-2.5-flash-lite        us-central1   thinking=minimal
+  - gemini-2.5-flash-lite        europe-west1  thinking=minimal
+  - gemini-2.5-flash-lite        global        thinking=low
+  - gemini-2.5-flash-lite        global        thinking=medium
+  - gemini-2.5-flash-lite        global        thinking=high
+  - gemini-2.5-pro               global        thinking=low
+  - gemini-2.5-pro               asia-south1   thinking=low
+  - gemini-2.5-pro               us-central1   thinking=low
+  - gemini-2.5-pro               europe-west1  thinking=low
+  - gemini-2.5-pro               global        thinking=medium
+  - gemini-2.5-pro               global        thinking=high
+
+>>> [1/48] gemini-3.5-flash @ global thinking=minimal
+    available  warmup=1478.9ms  mean=1078.9ms median=1096.0ms min=897.6 max=1387.1 sd=163.0 thoughts_med=None  (10/10 ok)
+
+>>> [2/48] gemini-3.5-flash @ asia-south1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"   } }
+
+>>> [3/48] gemini-3.5-flash @ us-central1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"   } }
+
+>>> [4/48] gemini-3.5-flash @ europe-west1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"   } ...
+
+>>> [5/48] gemini-3.5-flash @ global thinking=low
+    available  warmup=6521.8ms  mean=6011.4ms median=6055.5ms min=5245.5 max=6229.5 sd=284.6 thoughts_med=1219.0  (10/10 ok)
+
+>>> [6/48] gemini-3.5-flash @ global thinking=medium
+    available  warmup=7310.6ms  mean=7542.7ms median=7620.6ms min=6838.8 max=8211.0 sd=435.8 thoughts_med=1633.0  (10/10 ok)
+
+>>> [7/48] gemini-3.5-flash @ global thinking=high
+    available  warmup=8139.5ms  mean=8373.5ms median=8492.0ms min=7294.8 max=9818.2 sd=826.8 thoughts_med=1917.0  (10/10 ok)
+
+>>> [8/48] gemini-3-flash-preview @ global thinking=minimal
+    available  warmup=1761.3ms  mean=1394.9ms median=1407.8ms min=1190.1 max=1504.0 sd=90.1 thoughts_med=None  (10/10 ok)
+
+>>> [9/48] gemini-3-flash-preview @ asia-south1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"...
+
+>>> [10/48] gemini-3-flash-preview @ us-central1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"...
+
+>>> [11/48] gemini-3-flash-preview @ europe-west1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND...
+
+>>> [12/48] gemini-3-flash-preview @ global thinking=low
+    available  warmup=5221.3ms  mean=5397.7ms median=5454.2ms min=4847.3 max=5743.8 sd=300.0 thoughts_med=781.0  (10/10 ok)
+
+>>> [13/48] gemini-3-flash-preview @ global thinking=medium
+    available  warmup=8986.4ms  mean=7779.4ms median=7649.8ms min=7014.3 max=8600.0 sd=631.0 thoughts_med=1317.0  (10/10 ok)
+
+>>> [14/48] gemini-3-flash-preview @ global thinking=high
+    available  warmup=6113.7ms  mean=8154.7ms median=5729.9ms min=4794.4 max=23671.0 sd=6126.3 thoughts_med=834.0  (10/10 ok)
+
+>>> [15/48] gemini-3.1-flash-lite @ global thinking=minimal
+    available  warmup=1237.0ms  mean=1528.0ms median=877.8ms min=718.7 max=7129.6 sd=1975.3 thoughts_med=None  (10/10 ok)
+
+>>> [16/48] gemini-3.1-flash-lite @ asia-south1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND" ...
+
+>>> [17/48] gemini-3.1-flash-lite @ us-central1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND" ...
+
+>>> [18/48] gemini-3.1-flash-lite @ europe-west1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"...
+
+>>> [19/48] gemini-3.1-flash-lite @ global thinking=low
+    available  warmup=1934.4ms  mean=1384.0ms median=1336.1ms min=1227.7 max=2052.8 sd=245.2 thoughts_med=136.0  (10/10 ok)
+
+>>> [20/48] gemini-3.1-flash-lite @ global thinking=medium
+    available  warmup=3284.4ms  mean=2874.6ms median=2872.5ms min=2520.0 max=3480.0 sd=267.0 thoughts_med=694.0  (10/10 ok)
+
+>>> [21/48] gemini-3.1-flash-lite @ global thinking=high
+    available  warmup=4417.4ms  mean=5102.3ms median=4137.5ms min=3751.7 max=10266.9 sd=2392.8 thoughts_med=1087.0  (10/10 ok)
+
+>>> [22/48] gemini-3.1-pro-preview @ global thinking=minimal
+    available  warmup=2719.7ms  mean=2490.9ms median=2500.9ms min=1976.4 max=3175.4 sd=403.4 thoughts_med=None  (7/10 ok)
+
+>>> [23/48] gemini-3.1-pro-preview @ asia-south1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"...
+
+>>> [24/48] gemini-3.1-pro-preview @ us-central1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"...
+
+>>> [25/48] gemini-3.1-pro-preview @ europe-west1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND...
+
+>>> [26/48] gemini-3.1-pro-preview @ global thinking=low
+    available  warmup=10718.6ms  mean=10496.2ms median=10983.2ms min=7134.2 max=12922.3 sd=2329.3 thoughts_med=906.0  (10/10 ok)
+
+>>> [27/48] gemini-3.1-pro-preview @ global thinking=medium
+    available  warmup=12970.2ms  mean=11143.0ms median=11335.9ms min=8370.2 max=14055.7 sd=1549.4 thoughts_med=908.0  (10/10 ok)
+
+>>> [28/48] gemini-3.1-pro-preview @ global thinking=high
+    available  warmup=13190.2ms  mean=12061.9ms median=11676.4ms min=8664.2 max=16072.8 sd=2344.9 thoughts_med=1101.0  (10/10 ok)
+
+>>> [29/48] gemini-2.5-flash @ global thinking=minimal
+    available  warmup=1214.9ms  mean=980.6ms median=789.9ms min=702.9 max=2120.3 sd=444.6 thoughts_med=None  (10/10 ok)
+
+>>> [30/48] gemini-2.5-flash @ asia-south1 thinking=minimal
+    available  warmup=801.0ms  mean=570.4ms median=572.2ms min=483.5 max=666.3 sd=55.9 thoughts_med=None  (10/10 ok)
+
+>>> [31/48] gemini-2.5-flash @ us-central1 thinking=minimal
+    available  warmup=2092.0ms  mean=1151.1ms median=860.1ms min=676.3 max=3828.3 sd=950.1 thoughts_med=None  (10/10 ok)
+
+>>> [32/48] gemini-2.5-flash @ europe-west1 thinking=minimal
+    available  warmup=2724.1ms  mean=723.4ms median=730.3ms min=639.6 max=785.4 sd=51.3 thoughts_med=None  (10/10 ok)
+
+>>> [33/48] gemini-2.5-flash @ global thinking=low
+    available  warmup=3583.1ms  mean=3864.0ms median=3194.3ms min=2963.8 max=6881.4 sd=1345.9 thoughts_med=510.0  (10/10 ok)
+
+>>> [34/48] gemini-2.5-flash @ global thinking=medium
+    available  warmup=4270.0ms  mean=5771.2ms median=4135.0ms min=3584.5 max=12825.2 sd=3369.7 thoughts_med=674.0  (10/10 ok)
+
+>>> [35/48] gemini-2.5-flash @ global thinking=high
+    available  warmup=4924.3ms  mean=5684.2ms median=5325.0ms min=4350.9 max=7749.3 sd=1059.6 thoughts_med=904.0  (10/10 ok)
+
+>>> [36/48] gemini-2.5-flash-lite @ global thinking=minimal
+    available  warmup=1626.8ms  mean=782.4ms median=673.0ms min=304.2 max=1804.1 sd=451.3 thoughts_med=None  (10/10 ok)
+
+>>> [37/48] gemini-2.5-flash-lite @ asia-south1 thinking=minimal
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND" ...
+
+>>> [38/48] gemini-2.5-flash-lite @ us-central1 thinking=minimal
+    available  warmup=2112.3ms  mean=862.9ms median=725.2ms min=617.6 max=1475.1 sd=304.7 thoughts_med=None  (10/10 ok)
+
+>>> [39/48] gemini-2.5-flash-lite @ europe-west1 thinking=minimal
+    available  warmup=2648.5ms  mean=660.3ms median=636.2ms min=562.9 max=794.7 sd=75.5 thoughts_med=None  (10/10 ok)
+
+>>> [40/48] gemini-2.5-flash-lite @ global thinking=low
+    available  warmup=2248.7ms  mean=2131.2ms median=2160.5ms min=1310.1 max=3123.1 sd=638.8 thoughts_med=405.0  (10/10 ok)
+
+>>> [41/48] gemini-2.5-flash-lite @ global thinking=medium
+    available  warmup=11118.6ms  mean=8943.7ms median=8048.0ms min=7613.4 max=16213.7 sd=2597.7 thoughts_med=2808.0  (10/10 ok)
+
+>>> [42/48] gemini-2.5-flash-lite @ global thinking=high
+    available  warmup=9929.7ms  mean=7542.8ms median=5250.3ms min=2933.0 max=25101.7 sd=6769.5 thoughts_med=1298.5  (10/10 ok)
+
+>>> [43/48] gemini-2.5-pro @ global thinking=low
+    available  warmup=4980.7ms  mean=4933.7ms median=5068.7ms min=4149.1 max=5631.0 sd=478.3 thoughts_med=463.0  (10/10 ok)
+
+>>> [44/48] gemini-2.5-pro @ asia-south1 thinking=low
+    UNAVAILABLE/err: {   "error": {     "code": 404,     "message": "Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-pro` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",     "status": "NOT_FOUND"   } }
+
+>>> [45/48] gemini-2.5-pro @ us-central1 thinking=low
+    available  warmup=5998.8ms  mean=4986.2ms median=5075.8ms min=4301.6 max=5660.0 sd=467.1 thoughts_med=442.0  (10/10 ok)
+
+>>> [46/48] gemini-2.5-pro @ europe-west1 thinking=low
+    available  warmup=7368.7ms  mean=5095.9ms median=5142.7ms min=4444.4 max=5680.7 sd=373.6 thoughts_med=463.0  (10/10 ok)
+
+>>> [47/48] gemini-2.5-pro @ global thinking=medium
+    available  warmup=15870.3ms  mean=13331.9ms median=13780.4ms min=10769.5 max=15553.9 sd=1687.5 thoughts_med=1567.5  (10/10 ok)
+
+>>> [48/48] gemini-2.5-pro @ global thinking=high
+    available  warmup=15988.4ms  mean=15045.6ms median=14813.8ms min=14189.6 max=16010.1 sd=676.8 thoughts_med=1752.0  (10/10 ok)
+
+DONE in 2695.0s. Wrote:
+  gemini-latency-benchmark/results/raw_calls.jsonl
+  gemini-latency-benchmark/results/endpoints.json
+  gemini-latency-benchmark/results/endpoints.csv
+  gemini-latency-benchmark/results/run_meta.json

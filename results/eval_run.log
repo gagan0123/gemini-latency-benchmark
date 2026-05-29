@@ -1,0 +1,72 @@
+# quality eval: 17 configs x 8 items = 136 generations + judgements
+# judge: gemini-3.1-pro-preview @ medium | location: global | project: ai-readiness-awl
+  - gemini-3.5-flash         thinking=minimal
+  - gemini-3.5-flash         thinking=low
+  - gemini-3.5-flash         thinking=medium
+  - gemini-3-flash-preview   thinking=minimal
+  - gemini-3-flash-preview   thinking=low
+  - gemini-3-flash-preview   thinking=medium
+  - gemini-3.1-flash-lite    thinking=minimal
+  - gemini-3.1-flash-lite    thinking=low
+  - gemini-3.1-flash-lite    thinking=medium
+  - gemini-2.5-flash         thinking=minimal
+  - gemini-2.5-flash         thinking=low
+  - gemini-2.5-flash         thinking=medium
+  - gemini-2.5-flash-lite    thinking=minimal
+  - gemini-2.5-flash-lite    thinking=low
+  - gemini-2.5-flash-lite    thinking=medium
+  - gemini-2.5-pro           thinking=low
+  - gemini-2.5-pro           thinking=medium
+
+>>> [1/17] gemini-3.5-flash thinking=minimal
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [2/17] gemini-3.5-flash thinking=low
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [3/17] gemini-3.5-flash thinking=medium
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [4/17] gemini-3-flash-preview thinking=minimal
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [5/17] gemini-3-flash-preview thinking=low
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [6/17] gemini-3-flash-preview thinking=medium
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [7/17] gemini-3.1-flash-lite thinking=minimal
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [8/17] gemini-3.1-flash-lite thinking=low
+    scored=8/8 overall=4.62 correct=4.75 faith=4.88 halluc_rate=0.0 unanswerable=1/1
+
+>>> [9/17] gemini-3.1-flash-lite thinking=medium
+    scored=8/8 overall=4.88 correct=4.88 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [10/17] gemini-2.5-flash thinking=minimal
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [11/17] gemini-2.5-flash thinking=low
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [12/17] gemini-2.5-flash thinking=medium
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [13/17] gemini-2.5-flash-lite thinking=minimal
+    scored=8/8 overall=4.5 correct=4.62 faith=4.75 halluc_rate=0.125 unanswerable=1/1
+
+>>> [14/17] gemini-2.5-flash-lite thinking=low
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [15/17] gemini-2.5-flash-lite thinking=medium
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [16/17] gemini-2.5-pro thinking=low
+    scored=8/8 overall=4.88 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+>>> [17/17] gemini-2.5-pro thinking=medium
+    scored=8/8 overall=5 correct=5 faith=5 halluc_rate=0.0 unanswerable=1/1
+
+DONE in 1107.1s -> results/eval_raw.jsonl, results/eval_summary.{json,csv}
