@@ -1,0 +1,1338 @@
+{
+  "meta": {
+    "started_utc": "2026-05-29T06:55:59.562517+00:00",
+    "project": "ai-readiness-awl",
+    "runner_origin": {
+      "ip_masked": "223.185.17.x",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "country": "IN",
+      "org": "AS24560 Bharti Airtel Ltd., Telemedia Services",
+      "loc": "26.9196,75.7878",
+      "timezone": "Asia/Kolkata"
+    },
+    "config": {
+      "reps": 10,
+      "spacing_s": 0.5,
+      "max_output_tokens": 16384,
+      "temperature": 0.0,
+      "region_level": "min",
+      "phase": "all",
+      "regions": [
+        "global",
+        "asia-south1",
+        "us-central1",
+        "europe-west1"
+      ],
+      "models": [
+        "gemini-3.5-flash",
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-pro-preview",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro"
+      ],
+      "ttfb_definition": "send -> first user-visible content token (streaming)",
+      "connection": "persistent keep-alive reused across warmup+measured per endpoint"
+    },
+    "prompt_chars": 1286,
+    "n_endpoints": 48,
+    "finished_utc": "2026-05-29T07:40:54.954850+00:00",
+    "elapsed_s": 2695.0
+  },
+  "results": [
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1478.9,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 1078.9,
+        "median_ms": 1096.0,
+        "min_ms": 897.6,
+        "max_ms": 1387.1,
+        "stddev_ms": 163.0,
+        "p90_ms": 1249.5,
+        "p95_ms": 1318.3
+      },
+      "total_ms_median": 2659.3,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 387.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"   } }",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"   } }",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"   } ...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingLevel": "low"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 6521.8,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 6011.4,
+        "median_ms": 6055.5,
+        "min_ms": 5245.5,
+        "max_ms": 6229.5,
+        "stddev_ms": 284.6,
+        "p90_ms": 6212.9,
+        "p95_ms": 6221.2
+      },
+      "total_ms_median": 7768.8,
+      "thoughts_tokens_median": 1219.0,
+      "output_tokens_median": 490.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingLevel": "medium"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 7310.6,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 7542.7,
+        "median_ms": 7620.6,
+        "min_ms": 6838.8,
+        "max_ms": 8211.0,
+        "stddev_ms": 435.8,
+        "p90_ms": 7895.8,
+        "p95_ms": 8053.4
+      },
+      "total_ms_median": 9574.9,
+      "thoughts_tokens_median": 1633.0,
+      "output_tokens_median": 458.5,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingLevel": "high"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 8139.5,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 8373.5,
+        "median_ms": 8492.0,
+        "min_ms": 7294.8,
+        "max_ms": 9818.2,
+        "stddev_ms": 826.8,
+        "p90_ms": 9315.5,
+        "p95_ms": 9566.9
+      },
+      "total_ms_median": 10635.6,
+      "thoughts_tokens_median": 1917.0,
+      "output_tokens_median": 419.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1761.3,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 1394.9,
+        "median_ms": 1407.8,
+        "min_ms": 1190.1,
+        "max_ms": 1504.0,
+        "stddev_ms": 90.1,
+        "p90_ms": 1477.2,
+        "p95_ms": 1490.6
+      },
+      "total_ms_median": 2312.0,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 190.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingLevel": "low"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 5221.3,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 5397.7,
+        "median_ms": 5454.2,
+        "min_ms": 4847.3,
+        "max_ms": 5743.8,
+        "stddev_ms": 300.0,
+        "p90_ms": 5663.6,
+        "p95_ms": 5703.7
+      },
+      "total_ms_median": 6443.3,
+      "thoughts_tokens_median": 781.0,
+      "output_tokens_median": 224.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingLevel": "medium"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 8986.4,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 7779.4,
+        "median_ms": 7649.8,
+        "min_ms": 7014.3,
+        "max_ms": 8600.0,
+        "stddev_ms": 631.0,
+        "p90_ms": 8584.9,
+        "p95_ms": 8592.5
+      },
+      "total_ms_median": 9127.9,
+      "thoughts_tokens_median": 1317.0,
+      "output_tokens_median": 348.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "gen": "3x",
+      "family": "flash",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingLevel": "high"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 6113.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 8154.7,
+        "median_ms": 5729.9,
+        "min_ms": 4794.4,
+        "max_ms": 23671.0,
+        "stddev_ms": 6126.3,
+        "p90_ms": 15202.6,
+        "p95_ms": 19436.8
+      },
+      "total_ms_median": 7131.0,
+      "thoughts_tokens_median": 834.0,
+      "output_tokens_median": 304.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1237.0,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 1528.0,
+        "median_ms": 877.8,
+        "min_ms": 718.7,
+        "max_ms": 7129.6,
+        "stddev_ms": 1975.3,
+        "p90_ms": 1793.1,
+        "p95_ms": 4461.4
+      },
+      "total_ms_median": 1557.6,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 251.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\" ...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\" ...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingLevel": "low"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1934.4,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 1384.0,
+        "median_ms": 1336.1,
+        "min_ms": 1227.7,
+        "max_ms": 2052.8,
+        "stddev_ms": 245.2,
+        "p90_ms": 1478.0,
+        "p95_ms": 1765.4
+      },
+      "total_ms_median": 2086.1,
+      "thoughts_tokens_median": 136.0,
+      "output_tokens_median": 231.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingLevel": "medium"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 3284.4,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 2874.6,
+        "median_ms": 2872.5,
+        "min_ms": 2520.0,
+        "max_ms": 3480.0,
+        "stddev_ms": 267.0,
+        "p90_ms": 3054.0,
+        "p95_ms": 3267.0
+      },
+      "total_ms_median": 3585.5,
+      "thoughts_tokens_median": 694.0,
+      "output_tokens_median": 246.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "gen": "3x",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingLevel": "high"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 4417.4,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 5102.3,
+        "median_ms": 4137.5,
+        "min_ms": 3751.7,
+        "max_ms": 10266.9,
+        "stddev_ms": 2392.8,
+        "p90_ms": 9040.3,
+        "p95_ms": 9653.6
+      },
+      "total_ms_median": 4764.1,
+      "thoughts_tokens_median": 1087.0,
+      "output_tokens_median": 261.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2719.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 7,
+        "mean_ms": 2490.9,
+        "median_ms": 2500.9,
+        "min_ms": 1976.4,
+        "max_ms": 3175.4,
+        "stddev_ms": 403.4,
+        "p90_ms": 2928.3,
+        "p95_ms": 3051.8
+      },
+      "total_ms_median": 4371.9,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 223,
+      "n_ok": 7,
+      "n_fail": 3,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingLevel": "minimal"
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingLevel": "low"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 10718.6,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 10496.2,
+        "median_ms": 10983.2,
+        "min_ms": 7134.2,
+        "max_ms": 12922.3,
+        "stddev_ms": 2329.3,
+        "p90_ms": 12912.6,
+        "p95_ms": 12917.5
+      },
+      "total_ms_median": 13675.8,
+      "thoughts_tokens_median": 906.0,
+      "output_tokens_median": 304.5,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingLevel": "medium"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 12970.2,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 11143.0,
+        "median_ms": 11335.9,
+        "min_ms": 8370.2,
+        "max_ms": 14055.7,
+        "stddev_ms": 1549.4,
+        "p90_ms": 12453.6,
+        "p95_ms": 13254.6
+      },
+      "total_ms_median": 13729.7,
+      "thoughts_tokens_median": 908.0,
+      "output_tokens_median": 291.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "gen": "3x",
+      "family": "pro",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingLevel": "high"
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 13190.2,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 12061.9,
+        "median_ms": 11676.4,
+        "min_ms": 8664.2,
+        "max_ms": 16072.8,
+        "stddev_ms": 2344.9,
+        "p90_ms": 15916.4,
+        "p95_ms": 15994.6
+      },
+      "total_ms_median": 13599.3,
+      "thoughts_tokens_median": 1101.0,
+      "output_tokens_median": 275.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1214.9,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 980.6,
+        "median_ms": 789.9,
+        "min_ms": 702.9,
+        "max_ms": 2120.3,
+        "stddev_ms": 444.6,
+        "p90_ms": 1424.4,
+        "p95_ms": 1772.3
+      },
+      "total_ms_median": 1837.5,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 247.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 801.0,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 570.4,
+        "median_ms": 572.2,
+        "min_ms": 483.5,
+        "max_ms": 666.3,
+        "stddev_ms": 55.9,
+        "p90_ms": 630.6,
+        "p95_ms": 648.4
+      },
+      "total_ms_median": 1545.2,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 249.5,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2092.0,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 1151.1,
+        "median_ms": 860.1,
+        "min_ms": 676.3,
+        "max_ms": 3828.3,
+        "stddev_ms": 950.1,
+        "p90_ms": 1407.6,
+        "p95_ms": 2618.0
+      },
+      "total_ms_median": 2049.7,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 247.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2724.1,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 723.4,
+        "median_ms": 730.3,
+        "min_ms": 639.6,
+        "max_ms": 785.4,
+        "stddev_ms": 51.3,
+        "p90_ms": 784.1,
+        "p95_ms": 784.8
+      },
+      "total_ms_median": 1770.1,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 247.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 3583.1,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 3864.0,
+        "median_ms": 3194.3,
+        "min_ms": 2963.8,
+        "max_ms": 6881.4,
+        "stddev_ms": 1345.9,
+        "p90_ms": 5832.3,
+        "p95_ms": 6356.9
+      },
+      "total_ms_median": 4087.8,
+      "thoughts_tokens_median": 510.0,
+      "output_tokens_median": 232.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingBudget": 4096
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 4270.0,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 5771.2,
+        "median_ms": 4135.0,
+        "min_ms": 3584.5,
+        "max_ms": 12825.2,
+        "stddev_ms": 3369.7,
+        "p90_ms": 11133.6,
+        "p95_ms": 11979.4
+      },
+      "total_ms_median": 4879.7,
+      "thoughts_tokens_median": 674.0,
+      "output_tokens_median": 252.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "gen": "2.5",
+      "family": "flash",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingBudget": 24576
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 4924.3,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 5684.2,
+        "median_ms": 5325.0,
+        "min_ms": 4350.9,
+        "max_ms": 7749.3,
+        "stddev_ms": 1059.6,
+        "p90_ms": 7326.9,
+        "p95_ms": 7538.1
+      },
+      "total_ms_median": 6583.2,
+      "thoughts_tokens_median": 904.0,
+      "output_tokens_median": 341.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 1626.8,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 782.4,
+        "median_ms": 673.0,
+        "min_ms": 304.2,
+        "max_ms": 1804.1,
+        "stddev_ms": 451.3,
+        "p90_ms": 1364.7,
+        "p95_ms": 1584.4
+      },
+      "total_ms_median": 1665.6,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 327.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "asia-south1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-flash-lite` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\" ...",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "us-central1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2112.3,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 862.9,
+        "median_ms": 725.2,
+        "min_ms": 617.6,
+        "max_ms": 1475.1,
+        "stddev_ms": 304.7,
+        "p90_ms": 1305.1,
+        "p95_ms": 1390.1
+      },
+      "total_ms_median": 2118.2,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 296.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "europe-west1",
+      "level": "minimal",
+      "thinking_cfg": {
+        "thinkingBudget": 0
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2648.5,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 660.3,
+        "median_ms": 636.2,
+        "min_ms": 562.9,
+        "max_ms": 794.7,
+        "stddev_ms": 75.5,
+        "p90_ms": 745.8,
+        "p95_ms": 770.2
+      },
+      "total_ms_median": 1589.2,
+      "thoughts_tokens_median": null,
+      "output_tokens_median": 358.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 2248.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 2131.2,
+        "median_ms": 2160.5,
+        "min_ms": 1310.1,
+        "max_ms": 3123.1,
+        "stddev_ms": 638.8,
+        "p90_ms": 3066.4,
+        "p95_ms": 3094.8
+      },
+      "total_ms_median": 2784.6,
+      "thoughts_tokens_median": 405.0,
+      "output_tokens_median": 204.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingBudget": 4096
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 11118.6,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 8943.7,
+        "median_ms": 8048.0,
+        "min_ms": 7613.4,
+        "max_ms": 16213.7,
+        "stddev_ms": 2597.7,
+        "p90_ms": 9613.5,
+        "p95_ms": 12913.6
+      },
+      "total_ms_median": 8699.9,
+      "thoughts_tokens_median": 2808.0,
+      "output_tokens_median": 311.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "gen": "2.5",
+      "family": "flash-lite",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingBudget": 24576
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 9929.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 7542.8,
+        "median_ms": 5250.3,
+        "min_ms": 2933.0,
+        "max_ms": 25101.7,
+        "stddev_ms": 6769.5,
+        "p90_ms": 11324.0,
+        "p95_ms": 18212.8
+      },
+      "total_ms_median": 5829.1,
+      "thoughts_tokens_median": 1298.5,
+      "output_tokens_median": 306.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "global",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 4980.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 4933.7,
+        "median_ms": 5068.7,
+        "min_ms": 4149.1,
+        "max_ms": 5631.0,
+        "stddev_ms": 478.3,
+        "p90_ms": 5303.4,
+        "p95_ms": 5467.2
+      },
+      "total_ms_median": 6713.9,
+      "thoughts_tokens_median": 463.0,
+      "output_tokens_median": 232.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "asia-south1",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": false,
+      "avail_error": "{   \"error\": {     \"code\": 404,     \"message\": \"Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-pro` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions\",     \"status\": \"NOT_FOUND\"   } }",
+      "warmup_ttfb_ms": null,
+      "warmup_ok": false,
+      "measured": {},
+      "n_ok": 0,
+      "n_fail": 2
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "us-central1",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 5998.8,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 4986.2,
+        "median_ms": 5075.8,
+        "min_ms": 4301.6,
+        "max_ms": 5660.0,
+        "stddev_ms": 467.1,
+        "p90_ms": 5516.1,
+        "p95_ms": 5588.1
+      },
+      "total_ms_median": 6760.6,
+      "thoughts_tokens_median": 442.0,
+      "output_tokens_median": 233.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "europe-west1",
+      "level": "low",
+      "thinking_cfg": {
+        "thinkingBudget": 512
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 7368.7,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 5095.9,
+        "median_ms": 5142.7,
+        "min_ms": 4444.4,
+        "max_ms": 5680.7,
+        "stddev_ms": 373.6,
+        "p90_ms": 5537.7,
+        "p95_ms": 5609.2
+      },
+      "total_ms_median": 6717.7,
+      "thoughts_tokens_median": 463.0,
+      "output_tokens_median": 239.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "global",
+      "level": "medium",
+      "thinking_cfg": {
+        "thinkingBudget": 4096
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 15870.3,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 13331.9,
+        "median_ms": 13780.4,
+        "min_ms": 10769.5,
+        "max_ms": 15553.9,
+        "stddev_ms": 1687.5,
+        "p90_ms": 15280.6,
+        "p95_ms": 15417.2
+      },
+      "total_ms_median": 16094.1,
+      "thoughts_tokens_median": 1567.5,
+      "output_tokens_median": 321.5,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "gen": "2.5",
+      "family": "pro",
+      "location": "global",
+      "level": "high",
+      "thinking_cfg": {
+        "thinkingBudget": 24576
+      },
+      "available": true,
+      "avail_error": null,
+      "warmup_ttfb_ms": 15988.4,
+      "warmup_ok": true,
+      "measured": {
+        "n": 10,
+        "mean_ms": 15045.6,
+        "median_ms": 14813.8,
+        "min_ms": 14189.6,
+        "max_ms": 16010.1,
+        "stddev_ms": 676.8,
+        "p90_ms": 15931.9,
+        "p95_ms": 15971.0
+      },
+      "total_ms_median": 17451.9,
+      "thoughts_tokens_median": 1752.0,
+      "output_tokens_median": 352.0,
+      "n_ok": 10,
+      "n_fail": 0,
+      "thinking_truncated": false,
+      "n_truncated": 0
+    }
+  ]
+}

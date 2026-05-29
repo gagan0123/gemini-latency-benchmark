@@ -1,0 +1,49 @@
+model,gen,family,location,level,available,warmup_ttfb_ms,n_ok,n_fail,mean_ms,median_ms,min_ms,max_ms,stddev_ms,p90_ms,p95_ms,total_ms_median,thoughts_tokens_median,output_tokens_median,thinking_truncated,avail_error
+gemini-3.5-flash,3x,flash,global,minimal,True,1478.9,10,0,1078.9,1096.0,897.6,1387.1,163.0,1249.5,1318.3,2659.3,,387.0,False,
+gemini-3.5-flash,3x,flash,asia-south1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have "
+gemini-3.5-flash,3x,flash,us-central1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have "
+gemini-3.5-flash,3x,flash,europe-west1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.5-flash` was not found or your project does not have"
+gemini-3.5-flash,3x,flash,global,low,True,6521.8,10,0,6011.4,6055.5,5245.5,6229.5,284.6,6212.9,6221.2,7768.8,1219.0,490.0,False,
+gemini-3.5-flash,3x,flash,global,medium,True,7310.6,10,0,7542.7,7620.6,6838.8,8211.0,435.8,7895.8,8053.4,9574.9,1633.0,458.5,False,
+gemini-3.5-flash,3x,flash,global,high,True,8139.5,10,0,8373.5,8492.0,7294.8,9818.2,826.8,9315.5,9566.9,10635.6,1917.0,419.0,False,
+gemini-3-flash-preview,3x,flash,global,minimal,True,1761.3,10,0,1394.9,1407.8,1190.1,1504.0,90.1,1477.2,1490.6,2312.0,,190.0,False,
+gemini-3-flash-preview,3x,flash,asia-south1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not"
+gemini-3-flash-preview,3x,flash,us-central1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3-flash-preview` was not found or your project does not"
+gemini-3-flash-preview,3x,flash,europe-west1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3-flash-preview` was not found or your project does no"
+gemini-3-flash-preview,3x,flash,global,low,True,5221.3,10,0,5397.7,5454.2,4847.3,5743.8,300.0,5663.6,5703.7,6443.3,781.0,224.0,False,
+gemini-3-flash-preview,3x,flash,global,medium,True,8986.4,10,0,7779.4,7649.8,7014.3,8600.0,631.0,8584.9,8592.5,9127.9,1317.0,348.0,False,
+gemini-3-flash-preview,3x,flash,global,high,True,6113.7,10,0,8154.7,5729.9,4794.4,23671.0,6126.3,15202.6,19436.8,7131.0,834.0,304.0,False,
+gemini-3.1-flash-lite,3x,flash-lite,global,minimal,True,1237.0,10,0,1528.0,877.8,718.7,7129.6,1975.3,1793.1,4461.4,1557.6,,251.0,False,
+gemini-3.1-flash-lite,3x,flash-lite,asia-south1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not "
+gemini-3.1-flash-lite,3x,flash-lite,us-central1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not "
+gemini-3.1-flash-lite,3x,flash-lite,europe-west1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-flash-lite` was not found or your project does not"
+gemini-3.1-flash-lite,3x,flash-lite,global,low,True,1934.4,10,0,1384.0,1336.1,1227.7,2052.8,245.2,1478.0,1765.4,2086.1,136.0,231.0,False,
+gemini-3.1-flash-lite,3x,flash-lite,global,medium,True,3284.4,10,0,2874.6,2872.5,2520.0,3480.0,267.0,3054.0,3267.0,3585.5,694.0,246.0,False,
+gemini-3.1-flash-lite,3x,flash-lite,global,high,True,4417.4,10,0,5102.3,4137.5,3751.7,10266.9,2392.8,9040.3,9653.6,4764.1,1087.0,261.0,False,
+gemini-3.1-pro-preview,3x,pro,global,minimal,True,2719.7,7,3,2490.9,2500.9,1976.4,3175.4,403.4,2928.3,3051.8,4371.9,,223,False,
+gemini-3.1-pro-preview,3x,pro,asia-south1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not"
+gemini-3.1-pro-preview,3x,pro,us-central1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/us-central1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does not"
+gemini-3.1-pro-preview,3x,pro,europe-west1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/europe-west1/publishers/google/models/gemini-3.1-pro-preview` was not found or your project does no"
+gemini-3.1-pro-preview,3x,pro,global,low,True,10718.6,10,0,10496.2,10983.2,7134.2,12922.3,2329.3,12912.6,12917.5,13675.8,906.0,304.5,False,
+gemini-3.1-pro-preview,3x,pro,global,medium,True,12970.2,10,0,11143.0,11335.9,8370.2,14055.7,1549.4,12453.6,13254.6,13729.7,908.0,291.0,False,
+gemini-3.1-pro-preview,3x,pro,global,high,True,13190.2,10,0,12061.9,11676.4,8664.2,16072.8,2344.9,15916.4,15994.6,13599.3,1101.0,275.0,False,
+gemini-2.5-flash,2.5,flash,global,minimal,True,1214.9,10,0,980.6,789.9,702.9,2120.3,444.6,1424.4,1772.3,1837.5,,247.0,False,
+gemini-2.5-flash,2.5,flash,asia-south1,minimal,True,801.0,10,0,570.4,572.2,483.5,666.3,55.9,630.6,648.4,1545.2,,249.5,False,
+gemini-2.5-flash,2.5,flash,us-central1,minimal,True,2092.0,10,0,1151.1,860.1,676.3,3828.3,950.1,1407.6,2618.0,2049.7,,247.0,False,
+gemini-2.5-flash,2.5,flash,europe-west1,minimal,True,2724.1,10,0,723.4,730.3,639.6,785.4,51.3,784.1,784.8,1770.1,,247.0,False,
+gemini-2.5-flash,2.5,flash,global,low,True,3583.1,10,0,3864.0,3194.3,2963.8,6881.4,1345.9,5832.3,6356.9,4087.8,510.0,232.0,False,
+gemini-2.5-flash,2.5,flash,global,medium,True,4270.0,10,0,5771.2,4135.0,3584.5,12825.2,3369.7,11133.6,11979.4,4879.7,674.0,252.0,False,
+gemini-2.5-flash,2.5,flash,global,high,True,4924.3,10,0,5684.2,5325.0,4350.9,7749.3,1059.6,7326.9,7538.1,6583.2,904.0,341.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,global,minimal,True,1626.8,10,0,782.4,673.0,304.2,1804.1,451.3,1364.7,1584.4,1665.6,,327.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,asia-south1,minimal,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-flash-lite` was not found or your project does not "
+gemini-2.5-flash-lite,2.5,flash-lite,us-central1,minimal,True,2112.3,10,0,862.9,725.2,617.6,1475.1,304.7,1305.1,1390.1,2118.2,,296.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,europe-west1,minimal,True,2648.5,10,0,660.3,636.2,562.9,794.7,75.5,745.8,770.2,1589.2,,358.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,global,low,True,2248.7,10,0,2131.2,2160.5,1310.1,3123.1,638.8,3066.4,3094.8,2784.6,405.0,204.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,global,medium,True,11118.6,10,0,8943.7,8048.0,7613.4,16213.7,2597.7,9613.5,12913.6,8699.9,2808.0,311.0,False,
+gemini-2.5-flash-lite,2.5,flash-lite,global,high,True,9929.7,10,0,7542.8,5250.3,2933.0,25101.7,6769.5,11324.0,18212.8,5829.1,1298.5,306.0,False,
+gemini-2.5-pro,2.5,pro,global,low,True,4980.7,10,0,4933.7,5068.7,4149.1,5631.0,478.3,5303.4,5467.2,6713.9,463.0,232.0,False,
+gemini-2.5-pro,2.5,pro,asia-south1,low,False,,0,2,,,,,,,,,,,,"{   ""error"": {     ""code"": 404,     ""message"": ""Publisher Model `projects/ai-readiness-awl/locations/asia-south1/publishers/google/models/gemini-2.5-pro` was not found or your project does not have ac"
+gemini-2.5-pro,2.5,pro,us-central1,low,True,5998.8,10,0,4986.2,5075.8,4301.6,5660.0,467.1,5516.1,5588.1,6760.6,442.0,233.0,False,
+gemini-2.5-pro,2.5,pro,europe-west1,low,True,7368.7,10,0,5095.9,5142.7,4444.4,5680.7,373.6,5537.7,5609.2,6717.7,463.0,239.0,False,
+gemini-2.5-pro,2.5,pro,global,medium,True,15870.3,10,0,13331.9,13780.4,10769.5,15553.9,1687.5,15280.6,15417.2,16094.1,1567.5,321.5,False,
+gemini-2.5-pro,2.5,pro,global,high,True,15988.4,10,0,15045.6,14813.8,14189.6,16010.1,676.8,15931.9,15971.0,17451.9,1752.0,352.0,False,
